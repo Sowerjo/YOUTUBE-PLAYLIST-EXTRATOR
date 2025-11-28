@@ -1,0 +1,5 @@
+D:\DEV PESSOAL\PLAYLIST YOUTUBE EXTRACTOR\bin\Release\net8.0-windows\win-x64\publish\PlaylistYouTubeExtractor.exe
+D:\DEV PESSOAL\PLAYLIST YOUTUBE EXTRACTOR\bin\Release\net8.0-windows\win-x64\publish\PlaylistYouTubeExtractor.dll
+D:\DEV PESSOAL\PLAYLIST YOUTUBE EXTRACTOR\bin\Release\net8.0-windows\win-x64\publish\PlaylistYouTubeExtractor.deps.json
+D:\DEV PESSOAL\PLAYLIST YOUTUBE EXTRACTOR\bin\Release\net8.0-windows\win-x64\publish\PlaylistYouTubeExtractor.runtimeconfig.json
+D:\DEV PESSOAL\PLAYLIST YOUTUBE EXTRACTOR\bin\Release\net8.0-windows\win-x64\publish\PlaylistYouTubeExtractor.pdb
